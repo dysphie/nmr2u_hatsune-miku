@@ -1,0 +1,4 @@
+Hatsune Miku ver.2.3, the model bundled with MikuMikuDance.
+Modelling and data conversion: Animasa. Included with the modeler's permission.
+Hatsune Miku (c) Crypton Future Media, INC. (piapro.net)
+Non-commercial use only, following Crypton's character guidelines: https://piapro.net/intl/en_for_creators.html
